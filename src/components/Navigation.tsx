@@ -44,8 +44,9 @@ const Navigation = () => {
         <a
           href="#uvod"
           onClick={() => setIsOpen(false)}
-          className="font-display text-[17px] font-bold tracking-tight text-foreground sm:text-lg"
+          className="flex items-center gap-2 font-display text-[17px] font-bold tracking-tight text-foreground sm:text-lg"
         >
+          <img src="/logo-mark.svg" alt="" aria-hidden="true" width={28} height={24} className="h-6 w-auto" />
           Dominik Holešovský
         </a>
 
