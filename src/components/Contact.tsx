@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ChevronDown, Instagram, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { ChevronDown, Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { toast } from "sonner";
 import { z } from "zod";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -94,11 +94,9 @@ const Contact = () => {
   const border = (field: string) => (errors[field] ? "border-[#FF9B8A]" : "border-[#3A4A41]");
 
   const contacts = [
-    { icon: Phone, label: PHONE_DISPLAY, href: PHONE_HREF, external: false },
-    { icon: MessageCircle, label: t("contact.whatsapp"), href: WHATSAPP_URL, external: true },
+    { icon: Instagram, label: INSTAGRAM_HANDLE, href: INSTAGRAM_URL, external: true },
     { icon: Mail, label: EMAIL, href: `mailto:${EMAIL}`, external: false },
     { icon: MapPin, label: t("contact.gym"), href: MAP_URL, external: true },
-    { icon: Instagram, label: INSTAGRAM_HANDLE, href: INSTAGRAM_URL, external: true },
   ];
 
   return (
@@ -110,6 +108,21 @@ const Contact = () => {
           </h2>
           <p className="text-lg text-[#C9D3CC]">{t("contact.subtitle")}</p>
           <ul className="flex flex-col gap-1 pt-2">
+            <li className="flex min-h-[44px] flex-wrap items-center text-[17px] font-semibold text-[#F6F5F1]">
+              <a href={PHONE_HREF} className="group inline-flex items-center gap-3 transition-colors hover:text-lime">
+                <Phone className="h-5 w-5 shrink-0 text-lime transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:scale-110" aria-hidden="true" />
+                {PHONE_DISPLAY}
+              </a>
+              <span aria-hidden="true">,&nbsp;</span>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-lime/60 underline-offset-4 transition-colors hover:text-lime"
+              >
+                WhatsApp
+              </a>
+            </li>
             {contacts.map((item) => (
               <li key={item.href}>
                 <a
