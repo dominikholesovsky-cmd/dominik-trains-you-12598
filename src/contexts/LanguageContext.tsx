@@ -26,7 +26,7 @@ const translations: Record<Language, Record<string, string>> = {
     "hero.title1": "Silnější tělo.",
     "hero.title2": "Bez bolesti a zranění.",
     "hero.description":
-      "Nejdřív se podívám, jak se hýbeš. Dáme do pořádku hybnost a zdravé tělo a na tom postavíme tvůj cíl, ať je to síla, lepší postava, nebo pohyb bez bolesti.",
+      "Nejdřív se podívám, jak se hýbeš. Dáme do pořádku hybnost a zdravé tělo a na tom postavíme tvůj cíl, ať je to redukce tuku, síla a svaly, nebo pohyb bez bolesti.",
     "hero.cta": "Domluvit první trénink zdarma",
     "hero.pricing": "Ceník",
     "hero.clients": "klientů",
@@ -99,12 +99,12 @@ const translations: Record<Language, Record<string, string>> = {
     "about.desc1":
       "Jsem osobní trenér v Brně a trenér ve fitness s rekvalifikací akreditovanou MŠMT (Improve Academy). Dobrý trénink podle mě začíná tím, že rozumím člověku a tomu, jak se hýbe. Teprve potom přidáváme váhu.",
     "about.desc2":
-      "Hledám slabá místa a dysbalance, ladím hybnost a na zdravém základu stavíme to, co chceš ty: sílu, kondici, postavu nebo návrat ke sportu. Trénuji v MonsterGymu v Brně-Slatině, česky i anglicky.",
+      "Hledám slabá místa a dysbalance, ladím hybnost a na zdravém základu stavíme to, co chceš ty: sílu a svaly, redukci tuku, kondici nebo návrat ke sportu. Trénuji v MonsterGymu v Brně-Slatině, česky i anglicky.",
     "about.cert": "Trenér ve fitness · MŠMT · Improve Academy",
     "about.tag2": "Diagnostika pohybu",
     "about.tag3": "Prevence zranění",
-    "about.imageAlt": "Dominik Holešovský",
-    "about.gallery1": "Trénink s klientem v MonsterGymu",
+    "about.imageAlt": "Dominik Holešovský, osobní trenér v Brně",
+    "about.gallery1": "Silový trénink s klientem v MonsterGymu, Brno-Slatina",
     "about.gallery2": "Trénink s klientkou, cviky nad hlavu",
     "about.gallery3": "Trénink s klientkou, přítahy s jednoručkou",
 
@@ -163,7 +163,7 @@ const translations: Record<Language, Record<string, string>> = {
     "faq.title": "Časté otázky",
     "faq.subtitle": "Nenašel jsi odpověď? Napiš mi nebo zavolej, rád poradím.",
     "faq.q1": "Pro koho je osobní trénink?",
-    "faq.a1": "Pro každého, kdo chce silnější a zdravé tělo. Trénuji úplné začátečníky, lidi s bolestmi zad nebo kloubů, lidi po zranění i ty, kdo už cvičí a chtějí se posunout.",
+    "faq.a1": "Pro každého, kdo chce silnější a zdravé tělo. Trénuji úplné začátečníky, lidi, kteří chtějí zhubnout a shodit tuk, lidi s bolestmi zad nebo kloubů, lidi po zranění i ty, kdo už cvičí a chtějí se posunout.",
     "faq.q2": "Musím mít kondici, než začnu?",
     "faq.a2": "Ne. Začínáme přesně tam, kde jsi teď. Zátěž přidáváme postupně podle toho, co tvoje tělo zvládne.",
     "faq.q3": "Jak probíhá první trénink zdarma?",
@@ -201,7 +201,7 @@ const translations: Record<Language, Record<string, string>> = {
     "hero.title1": "A stronger body.",
     "hero.title2": "Without pain or injuries.",
     "hero.description":
-      "First I look at how you move. We get your mobility and body healthy, then build toward your goal: more strength, a better physique, or simply moving without pain.",
+      "First I look at how you move. We get your mobility and body healthy, then build toward your goal: fat loss, more strength and muscle, or simply moving without pain.",
     "hero.cta": "Book your first session free",
     "hero.pricing": "Pricing",
     "hero.clients": "clients",
@@ -274,12 +274,12 @@ const translations: Record<Language, Record<string, string>> = {
     "about.desc1":
       "I'm a certified fitness trainer (MŠMT-accredited qualification, Improve Academy). I believe good training starts with understanding the person and how they move. Only then do we add weight.",
     "about.desc2":
-      "I look for weak spots and imbalances, work on your mobility, and on that healthy base we build what you want: strength, fitness, physique or a return to sport. I train at MonsterGym in Brno-Slatina, in Czech and English.",
+      "I look for weak spots and imbalances, work on your mobility, and on that healthy base we build what you want: strength and muscle, fat loss, fitness or a return to sport. I train at MonsterGym in Brno-Slatina, in Czech and English.",
     "about.cert": "Fitness trainer · MŠMT · Improve Academy",
     "about.tag2": "Movement assessment",
     "about.tag3": "Injury prevention",
-    "about.imageAlt": "Dominik Holešovský",
-    "about.gallery1": "Training session with a client at MonsterGym",
+    "about.imageAlt": "Dominik Holešovský, personal trainer in Brno",
+    "about.gallery1": "Strength training with a client at MonsterGym, Brno-Slatina",
     "about.gallery2": "Training session with a client, overhead work",
     "about.gallery3": "Training session with a client, dumbbell rows",
 
@@ -338,7 +338,7 @@ const translations: Record<Language, Record<string, string>> = {
     "faq.title": "FAQ",
     "faq.subtitle": "Didn't find your answer? Message or call me, happy to help.",
     "faq.q1": "Who is personal training for?",
-    "faq.a1": "For anyone who wants a stronger, healthy body. I train complete beginners, people with back or joint pain, people after an injury and those who already train and want to progress.",
+    "faq.a1": "For anyone who wants a stronger, healthy body. I train complete beginners, people who want to lose weight and body fat, people with back or joint pain, people after an injury and those who already train and want to progress.",
     "faq.q2": "Do I need to be fit before I start?",
     "faq.a2": "No. We start exactly where you are now and add load gradually, based on what your body can handle.",
     "faq.q3": "How does the free first session work?",
